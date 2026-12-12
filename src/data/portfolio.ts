@@ -103,10 +103,10 @@ export const PORTFOLIO_PROFILE: PortfolioProfile = {
   },
   location: 'Chennai, India',
   // Editable email: set your direct email address here for mailto & direct display
-  email: 'harishv.dev@example.com',
+  email: 'harish.omkanna@gmail.com',
   githubUrl: 'https://github.com/Harish8489',
   // Editable LinkedIn URL: paste your full LinkedIn profile URL when ready
-  linkedinUrl: '',
+  linkedinUrl: 'https://www.linkedin.com/in/harishvekatraman/',
   resumeUrl: '/Harish_V_Resume.pdf',
 }
 

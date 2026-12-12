@@ -214,7 +214,9 @@ export function ContactSection() {
                         <span className="block font-mono text-[11px] text-[var(--text-muted)] uppercase">
                           LinkedIn
                         </span>
-                        <span className="block font-medium">Connect on LinkedIn</span>
+                        <span className="block truncate font-medium">
+                          {PORTFOLIO_PROFILE.linkedinUrl.replace(/^https?:\/\/(www\.)?/, '').replace(/\/$/, '')}
+                        </span>
                       </span>
                     </span>
                     <ArrowUpRight className="h-4 w-4 text-[var(--text-muted)]" />
@@ -446,6 +448,16 @@ export function ContactSection() {
             >
               GitHub
             </a>
+            {PORTFOLIO_PROFILE.linkedinUrl && (
+              <a
+                href={PORTFOLIO_PROFILE.linkedinUrl}
+                target="_blank"
+                rel="noopener noreferrer"
+                className="hover:text-[var(--text-primary)]"
+              >
+                LinkedIn
+              </a>
+            )}
             <span className="font-mono text-[11px] text-[var(--text-muted)]">
               © 2026 {PORTFOLIO_PROFILE.name}
             </span>
