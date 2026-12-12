@@ -1,0 +1,90 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="color-scheme" content="light dark" />
+    <script>
+      try {
+        const stored = localStorage.getItem('color-scheme');
+        document.querySelector('meta[name="color-scheme"]').content = stored || 'dark';
+      } catch {
+        document.querySelector('meta[name="color-scheme"]').content = 'dark';
+      }
+    </script>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>HARISH V — Python Developer | AI &amp; Machine Learning Engineer</title>
+    <meta
+      name="description"
+      content="Portfolio of Harish V — Computer Science Engineer, Python Developer, and AI & Machine Learning Engineer building intelligent software, deep learning systems, RAG applications, and full-stack platforms."
+    />
+    <meta
+      name="keywords"
+      content="Harish V, Python Developer, AI Engineer, Machine Learning Engineer, Deep Learning, RAG, LLMs, CropGuard, AI Interview Simulator, SA Engineering College, Portfolio"
+    />
+    <meta name="author" content="Harish V" />
+    <meta name="theme-color" content="#05060A" />
+
+    <!-- Open Graph -->
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content="HARISH V — Python Developer | AI &amp; Machine Learning Engineer" />
+    <meta
+      property="og:description"
+      content="Engineering Intelligence. Building What's Next. Explore AI, Deep Learning, RAG, and full-stack engineering projects by Harish V."
+    />
+    <meta property="og:image" content="/og-cover.svg" />
+    <meta property="og:locale" content="en_US" />
+
+    <!-- Twitter Card -->
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="HARISH V — Python Developer | AI &amp; Machine Learning Engineer" />
+    <meta
+      name="twitter:description"
+      content="Engineering Intelligence. Building What's Next. Explore AI, Deep Learning, RAG, and full-stack engineering projects by Harish V."
+    />
+    <meta name="twitter:image" content="/og-cover.svg" />
+
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+
+    <!-- Editorial & Technical Typography -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Inter:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500;600&family=Syne:wght@600;700;800&display=swap"
+      rel="stylesheet"
+    />
+
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "Person",
+        "name": "Harish V",
+        "jobTitle": "Python Developer | AI & Machine Learning Engineer",
+        "description": "Computer Science Engineer passionate about building intelligent software, Python development, and AI-powered solutions.",
+        "alumniOf": {
+          "@type": "CollegeOrUniversity",
+          "name": "SA Engineering College"
+        },
+        "sameAs": [
+          "https://github.com/Harish8489"
+        ],
+        "knowsAbout": [
+          "Python",
+          "Machine Learning",
+          "Deep Learning",
+          "Natural Language Processing",
+          "Generative AI",
+          "Large Language Models",
+          "Retrieval-Augmented Generation",
+          "Node.js",
+          "Express.js",
+          "MongoDB",
+          "MySQL"
+        ]
+      }
+    </script>
+  </head>
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>

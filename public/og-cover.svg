@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630" fill="none">
+  <rect width="1200" height="630" fill="#05060A"/>
+  <circle cx="920" cy="280" r="240" fill="url(#glow1)" fill-opacity="0.32"/>
+  <circle cx="300" cy="460" r="220" fill="url(#glow2)" fill-opacity="0.22"/>
+  <rect x="48" y="48" width="1104" height="534" rx="28" stroke="#FFFFFF" stroke-opacity="0.1"/>
+  <text x="96" y="130" fill="#22D3EE" font-family="monospace" font-size="20" letter-spacing="4">HARISH V · PORTFOLIO 2026</text>
+  <text x="96" y="255" fill="#F8FAFC" font-family="sans-serif" font-size="72" font-weight="700">Engineering Intelligence.</text>
+  <text x="96" y="340" fill="#94A3B8" font-family="sans-serif" font-size="72" font-weight="700">Building What's Next.</text>
+  <text x="96" y="430" fill="#CBD5E1" font-family="sans-serif" font-size="28">Python Developer | AI &amp; Machine Learning Engineer</text>
+  <text x="96" y="520" fill="#64748B" font-family="monospace" font-size="20">github.com/Harish8489</text>
+  <defs>
+    <radialGradient id="glow1" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(920 280) rotate(90) scale(240)">
+      <stop stop-color="#3B82F6"/>
+      <stop offset="1" stop-color="#3B82F6" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="glow2" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(300 460) rotate(90) scale(220)">
+      <stop stop-color="#8B5CF6"/>
+      <stop offset="1" stop-color="#8B5CF6" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+</svg>
+

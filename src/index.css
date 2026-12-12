@@ -1,0 +1,265 @@
+@import "tailwindcss";
+
+@theme {
+  --font-display: "Syne", "Inter", system-ui, sans-serif;
+  --font-serif: "Instrument Serif", Georgia, serif;
+  --font-sans: "Inter", system-ui, -apple-system, sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
+}
+
+:root {
+  color-scheme: light dark;
+
+  &:has(> head > meta[name="color-scheme"][content="dark"]) {
+    color-scheme: dark;
+  }
+
+  &:has(> head > meta[name="color-scheme"][content="light"]) {
+    color-scheme: light;
+  }
+
+  --bg-base: light-dark(#f6f7fb, #05060a);
+  --bg-charcoal: light-dark(#eef1f7, #0a0d14);
+  --bg-surface: light-dark(rgba(255, 255, 255, 0.78), rgba(13, 17, 28, 0.68));
+  --bg-surface-strong: light-dark(rgba(255, 255, 255, 0.94), rgba(15, 20, 34, 0.88));
+  --bg-pill: light-dark(rgba(15, 23, 42, 0.05), rgba(255, 255, 255, 0.05));
+
+  --border-subtle: light-dark(rgba(15, 23, 42, 0.09), rgba(255, 255, 255, 0.09));
+  --border-highlight: light-dark(rgba(37, 99, 235, 0.3), rgba(59, 130, 246, 0.35));
+
+  --text-primary: light-dark(#090c14, #f8fafc);
+  --text-secondary: light-dark(#475569, #94a3b8);
+  --text-muted: light-dark(#64748b, #64748b);
+
+  --accent-blue: light-dark(#2563eb, #3b82f6);
+  --accent-violet: light-dark(#7c3aed, #8b5cf6);
+  --accent-cyan: light-dark(#0891b2, #22d3ee);
+
+  --shadow-card: light-dark(
+    0 20px 50px -24px rgba(15, 23, 42, 0.14),
+    0 24px 60px -24px rgba(0, 0, 0, 0.78)
+  );
+  --shadow-glow: light-dark(
+    0 0 40px -10px rgba(37, 99, 235, 0.2),
+    0 0 50px -12px rgba(59, 130, 246, 0.28)
+  );
+}
+
+@layer base {
+  html {
+    background-color: var(--bg-base);
+    color: var(--text-primary);
+    font-family: var(--font-sans);
+    scroll-behavior: smooth;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+    text-rendering: optimizeLegibility;
+  }
+
+  body {
+    background-color: var(--bg-base);
+    color: var(--text-primary);
+    overflow-x: clip;
+    min-height: 100dvh;
+  }
+
+  ::selection {
+    background-color: rgba(59, 130, 246, 0.3);
+    color: var(--text-primary);
+  }
+}
+
+/* Skip to content link */
+.skip-link {
+  position: fixed;
+  top: -100px;
+  left: 1rem;
+  z-index: 100;
+  padding: 0.65rem 1.1rem;
+  border-radius: 999px;
+  background: var(--accent-blue);
+  color: #ffffff;
+  font-size: 0.875rem;
+  font-weight: 600;
+  text-decoration: none;
+  transition: top 0.2s ease;
+}
+.skip-link:focus {
+  top: 1rem;
+}
+
+/* Focus styles */
+:focus-visible {
+  outline: 2px solid var(--accent-cyan);
+  outline-offset: 3px;
+}
+
+/* Subtle editorial grid & noise overlay */
+.bg-architectural-grid {
+  background-image:
+    linear-gradient(to right, var(--border-subtle) 1px, transparent 1px),
+    linear-gradient(to bottom, var(--border-subtle) 1px, transparent 1px);
+  background-size: 64px 64px;
+}
+
+.glass-panel {
+  background: var(--bg-surface);
+  border: 1px solid var(--border-subtle);
+  backdrop-filter: blur(20px) saturate(140%);
+  -webkit-backdrop-filter: blur(20px) saturate(140%);
+  box-shadow: var(--shadow-card);
+}
+
+.glass-panel-strong {
+  background: var(--bg-surface-strong);
+  border: 1px solid var(--border-subtle);
+  backdrop-filter: blur(24px) saturate(150%);
+  -webkit-backdrop-filter: blur(24px) saturate(150%);
+  box-shadow: var(--shadow-card);
+}
+
+/* Gradient typography utilities */
+.text-gradient-ai {
+  background: linear-gradient(120deg, var(--text-primary) 15%, var(--accent-blue) 52%, var(--accent-violet) 78%, var(--accent-cyan) 100%);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}
+
+.text-gradient-accent {
+  background: linear-gradient(110deg, var(--accent-blue), var(--accent-violet) 55%, var(--accent-cyan));
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}
+
+/* Native top-layer modal dialog rules (prevents background scroll chaining) */
+dialog.project-dialog:modal {
+  overscroll-behavior: contain;
+  margin: auto;
+  max-width: min(1080px, calc(100vw - 1.5rem));
+  max-height: calc(100dvh - 2rem);
+  width: 100%;
+  border: 1px solid var(--border-subtle);
+  border-radius: 1.5rem;
+  background: var(--bg-surface-strong);
+  color: var(--text-primary);
+  padding: 0;
+  box-shadow: 0 32px 90px -20px rgba(0, 0, 0, 0.85);
+}
+
+dialog.project-dialog::backdrop {
+  overflow: hidden;
+  overscroll-behavior: contain;
+  background: light-dark(rgba(9, 12, 20, 0.45), rgba(3, 4, 8, 0.78));
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  dialog.project-dialog[open] {
+    animation: dialog-enter 0.28s cubic-bezier(0.16, 1, 0.3, 1);
+  }
+}
+
+@keyframes dialog-enter {
+  from {
+    opacity: 0;
+    transform: translateY(14px) scale(0.985);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0) scale(1);
+  }
+}
+
+/* Modern post-interaction form validation (:user-invalid / :user-valid) */
+.field-control {
+  width: 100%;
+  border-radius: 0.9rem;
+  border: 1px solid var(--border-subtle);
+  background: var(--bg-pill);
+  color: var(--text-primary);
+  padding: 0.85rem 1rem;
+  font-size: 0.95rem;
+  transition: border-color 0.2s ease, background-color 0.2s ease, box-shadow 0.2s ease;
+}
+
+.field-control:focus {
+  outline: none;
+  border-color: var(--accent-blue);
+  box-shadow: 0 0 0 3px rgba(59, 130, 246, 0.18);
+}
+
+.field-control:is(:user-invalid, .user-invalid-fallback) {
+  border-color: #ef4444;
+  background-color: rgba(239, 68, 68, 0.07);
+}
+
+.field-control:is(:user-valid, .user-valid-fallback) {
+  border-color: rgba(34, 211, 238, 0.55);
+}
+
+.field-error {
+  display: none;
+  margin-top: 0.4rem;
+  font-size: 0.8125rem;
+  color: light-dark(#dc2626, #f87171);
+}
+
+.field-control:is(:user-invalid, .user-invalid-fallback) + .field-error {
+  display: flex;
+  align-items: center;
+  gap: 0.35rem;
+}
+
+/* Ambient pulse for availability status */
+.status-pulse {
+  position: relative;
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .status-pulse::after {
+    content: "";
+    position: absolute;
+    inset: -3px;
+    border-radius: 9999px;
+    border: 1px solid #22d3ee;
+    animation: pulse-ring 2.2s cubic-bezier(0.22, 1, 0.36, 1) infinite;
+  }
+}
+
+@keyframes pulse-ring {
+  0% {
+    transform: scale(0.9);
+    opacity: 0.8;
+  }
+  80%,
+  100% {
+    transform: scale(2.1);
+    opacity: 0;
+  }
+}
+
+/* Visually hidden utility for live announcements */
+.visually-hidden:where(:not(:focus-within, :active)) {
+  position: absolute !important;
+  clip-path: inset(50%) !important;
+  overflow: hidden !important;
+  width: 1px !important;
+  height: 1px !important;
+  margin: -1px !important;
+  padding: 0 !important;
+  border: 0 !important;
+  white-space: nowrap !important;
+}
+
+/* Hide default cursor only when custom desktop cursor is active */
+@media (hover: hover) and (pointer: fine) and (prefers-reduced-motion: no-preference) {
+  body.has-custom-cursor,
+  body.has-custom-cursor a,
+  body.has-custom-cursor button,
+  body.has-custom-cursor [role="button"] {
+    cursor: none;
+  }
+}

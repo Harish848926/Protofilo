@@ -1,0 +1,47 @@
+%PDF-1.4
+1 0 obj << /Type /Catalog /Pages 2 0 R >> endobj
+2 0 obj << /Type /Pages /Kids [3 0 R] /Count 1 >> endobj
+3 0 obj << /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Contents 4 0 R /Resources << /Font << /F1 5 0 R /F2 6 0 R >> >> >> endobj
+4 0 obj << /Length 2123 >> stream
+BT
+/F2 18 Tf 1 0 0 1 54 750 Tm (HARISH V) Tj
+/F1 11 Tf 1 0 0 1 54 728 Tm (Python Developer | AI Engineer | Machine Learning Enthusiast) Tj
+/F1 9.5 Tf 1 0 0 1 54 714 Tm (Location: Chennai, India  |  GitHub: https://github.com/Harish8489) Tj
+/F2 11.5 Tf 1 0 0 1 54 686 Tm (SUMMARY) Tj
+/F1 9.5 Tf 1 0 0 1 54 670 Tm (Computer Science Engineer passionate about building intelligent software, Python development,) Tj
+/F1 9.5 Tf 1 0 0 1 54 656 Tm (and AI-powered solutions. Focused on transforming complex problems into practical technology.) Tj
+/F2 11.5 Tf 1 0 0 1 54 628 Tm (EDUCATION) Tj
+/F1 9.5 Tf 1 0 0 1 54 612 Tm (B.Tech in Computer Science and Engineering - SA Engineering College) Tj
+/F2 11.5 Tf 1 0 0 1 54 584 Tm (TECHNICAL SKILLS) Tj
+/F1 9.5 Tf 1 0 0 1 54 568 Tm (Programming: Python, Java, C, C++, JavaScript) Tj
+/F1 9.5 Tf 1 0 0 1 54 554 Tm (AI & ML: Machine Learning, Deep Learning, NLP, Generative AI, LLMs, RAG) Tj
+/F1 9.5 Tf 1 0 0 1 54 540 Tm (Backend & Databases: Node.js, Express.js, MongoDB, MySQL) Tj
+/F1 9.5 Tf 1 0 0 1 54 526 Tm (Tools & Cloud: Git, GitHub, VS Code, Google Colab, AWS Fundamentals, NVIDIA AI Ecosystem) Tj
+/F2 11.5 Tf 1 0 0 1 54 498 Tm (FEATURED PROJECTS) Tj
+/F2 9.5 Tf 1 0 0 1 54 482 Tm (1. CropGuard - AI-Based Plant Disease Detection) Tj
+/F1 9.2 Tf 1 0 0 1 54 468 Tm (   Deep learning classification \(PlantVillage dataset\) + RAG organic recommendations \(NVIDIA AI\).) Tj
+/F2 9.5 Tf 1 0 0 1 54 454 Tm (2. AI Interview Simulator) Tj
+/F1 9.2 Tf 1 0 0 1 54 440 Tm (   Intelligent mock interviews, AI question generation, speech recognition & automated feedback.) Tj
+/F2 9.5 Tf 1 0 0 1 54 426 Tm (3. Tourism Package Booking System) Tj
+/F1 9.2 Tf 1 0 0 1 54 412 Tm (   Package management, booking workflow, and database integration.) Tj
+/F2 11.5 Tf 1 0 0 1 54 384 Tm (CERTIFICATIONS) Tj
+/F1 9.5 Tf 1 0 0 1 54 368 Tm (- TCS Generative AI   |   - Infosys Frontend and Backend) Tj
+/F1 9.5 Tf 1 0 0 1 54 354 Tm (- Cisco Networking and Cybersecurity   |   - NxtWave Full Stack Development) Tj
+/F1 9.5 Tf 1 0 0 1 54 340 Tm (- AWS Cloud Learning   |   - IIT Kharagpur Generative AI Learning) Tj
+ET
+endstream endobj
+5 0 obj << /Type /Font /Subtype /Type1 /BaseFont /Helvetica >> endobj
+6 0 obj << /Type /Font /Subtype /Type1 /BaseFont /Helvetica-Bold >> endobj
+xref
+0 7
+0000000000 65535 f 
+0000000009 00000 n 
+0000000058 00000 n 
+0000000115 00000 n 
+0000000251 00000 n 
+0000002425 00000 n 
+0000002495 00000 n 
+trailer << /Size 7 /Root 1 0 R >>
+startxref
+2570
+%%EOF
